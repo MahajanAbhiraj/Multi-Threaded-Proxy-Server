@@ -124,4 +124,4 @@ If you are on Windows, you can run this project using **Ubuntu in WSL**:
 ---
 
 ## 👤 Author
-Developed as part of a networking systems assignment/project.  
+Mahajan Abhiraj(Developed as a part of project) 
